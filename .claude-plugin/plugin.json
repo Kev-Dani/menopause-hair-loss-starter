@@ -1,0 +1,19 @@
+{
+  "name": "menopause-hair-loss-starter",
+  "displayName": "Menopause Hair Thinning & Hair Loss Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction to hair thinning, shedding, hair loss and new facial hair in perimenopause and after menopause for women in Canada and the United States: why hair changes around menopause, how common it is, how hair grows, what else adds up at this stage, why it matters, a quick hair check-in that never diagnoses, and the warning signs that need a doctor or dermatologist. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-hair-loss-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-hair-loss-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "hair loss",
+    "hair thinning",
+    "facial hair",
+    "women's health"
+  ]
+}
